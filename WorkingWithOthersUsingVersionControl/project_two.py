@@ -3,4 +3,4 @@ import matplotlib.pyplot as plt
 import numpy as np  
 
 def do_stuff():
-    return 5 + 6
+    return 7 + 6
