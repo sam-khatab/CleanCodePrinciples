@@ -1,0 +1,10 @@
+root - INFO - attempting to divide 3.4 by 0
+root - ERROR - denominator cannot be zero
+root - ERROR - numerator and denominator must be floats
+root - INFO - attempting to divide 4.5 by 2.7
+root - INFO - SUCCESS: 4.5 divided by 2.7 is 1.6666666666666665
+root - INFO - attempting to divide -3.8 by 2.1
+root - INFO - SUCCESS: -3.8 divided by 2.1 is -1.8095238095238093
+root - INFO - attempting to divide 1 by 2
+root - ERROR - numerator and denominator must be floats
+root - INFO - Attempting to count number of words in 5
